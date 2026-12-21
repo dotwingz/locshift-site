@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LocShift: set your iPhone's GPS location from Windows</title>
+  <meta name="description" content="LocShift is a small Windows app that sets a simulated GPS location on a USB-connected iPhone. Pick a spot on the map and click Teleport. Works with iOS 17 and 18 without admin rights." />
+  <meta property="og:title" content="LocShift: set your iPhone's GPS location from Windows" />
+  <meta property="og:description" content="Plug in your iPhone, pick a spot on the map, click Teleport." />
+  <meta property="og:image" content="img/app-light.png" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><img src="img/icon.png" alt="" width="28" height="28" /> LocShift</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">For Windows 10 and 11</p>
+          <h1>Put your iPhone anywhere on the map.</h1>
+          <p class="lead">LocShift sets a simulated GPS location on an iPhone connected by USB. Plug it in, pick a spot, click <strong>Teleport</strong>. No jailbreak, no app on the phone.</p>
+          <div class="cta">
+            <a class="btn btn-big download-link" href="https://github.com/dotwingz/locshift-site/releases/latest">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.4 4.5v7H3zm0 13 7.4 1v-7H3zm8.3 1.1L21 21v-8.5h-9.7zm0-15.2v7.1H21V3z"/></svg>
+              Download for Windows
+            </a>
+            <span class="cta-meta"><span class="version-label">Free</span> · 64-bit installer · macOS coming later</span>
+          </div>
+        </div>
+        <figure class="hero-shot">
+          <picture>
+            <source srcset="img/app-dark.png" media="(prefers-color-scheme: dark)" />
+            <img src="img/app-light.png" width="1120" height="720" alt="LocShift window: a map with a pin, and side panels showing a connected iPhone, latitude and longitude, and the Teleport button" />
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <h2>Everything you need, nothing you don't</h2>
+        <p class="section-lead">A focused tool that does one job well.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="ico">📍</div>
+            <h3>Click the map, then Teleport</h3>
+            <p>Drop a pin anywhere in the world and send it to the phone in one click. Apple Maps and every other app see the new spot within seconds.</p>
+          </article>
+          <article class="card">
+            <div class="ico">🔎</div>
+            <h3>Search or paste coordinates</h3>
+            <p>Look up an address or landmark, type latitude and longitude, or paste a pair like <code>51.5074, -0.1278</code> straight from Google Maps.</p>
+          </article>
+          <article class="card">
+            <div class="ico">⭐</div>
+            <h3>Favourites and recents</h3>
+            <p>Save the places you use often, rename them, and jump back to anywhere you've been recently.</p>
+          </article>
+          <article class="card">
+            <div class="ico">↩️</div>
+            <h3>Reset in one click</h3>
+            <p>Hit <strong>Reset location</strong> and the phone goes straight back to its real GPS position.</p>
+          </article>
+          <article class="card">
+            <div class="ico">🔓</div>
+            <h3>iOS 17 and 18 without admin</h3>
+            <p>On iOS 17.4 and newer LocShift connects through a userspace tunnel, so there's no driver to install and no administrator prompt.</p>
+          </article>
+          <article class="card">
+            <div class="ico">🧭</div>
+            <h3>Guided setup</h3>
+            <p>A live checklist walks you through Apple device support, the Trust prompt and Developer Mode, with a clear fix for each step.</p>
+          </article>
+          <article class="card">
+            <div class="ico">📱</div>
+            <h3>Several phones</h3>
+            <p>Plug in more than one iPhone and switch between them. Plugging and unplugging is picked up in about a second.</p>
+          </article>
+          <article class="card">
+            <div class="ico">🌙</div>
+            <h3>Light and dark</h3>
+            <p>Follows your Windows theme. A small native app built on Tauri, with no bundled browser engine.</p>
+          </article>
+          <article class="card">
+            <div class="ico">🛡️</div>
+            <h3>Private by design</h3>
+            <p>No account, no sign-in, no personal data collected. Your places are stored only on your PC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="wrap split">
+        <div>
+          <h2>Up and running in three steps</h2>
+          <ol class="steps">
+            <li>
+              <h3>Install LocShift and Apple Devices</h3>
+              <p>Run the LocShift installer. If you don't have it yet, get the free <a href="https://support.apple.com/118290" rel="noopener">Apple Devices</a> app from the Microsoft Store (or iTunes) so Windows can talk to your iPhone.</p>
+            </li>
+            <li>
+              <h3>Connect and trust</h3>
+              <p>Plug in the iPhone with a data cable, unlock it and tap <strong>Trust</strong>. On iOS 16 and newer, LocShift shows you how to switch on Developer Mode.</p>
+            </li>
+            <li>
+              <h3>Pick a spot and Teleport</h3>
+              <p>Click the map, search, or enter coordinates, then press <strong>Teleport</strong>. Press <strong>Reset location</strong> when you're done.</p>
+            </li>
+          </ol>
+        </div>
+        <figure class="side-shot">
+          <img src="img/guide.png" width="330" height="360" alt="LocShift's iPhone panel showing a setup checklist with a hint to turn on Developer Mode" loading="lazy" />
+          <figcaption>The setup checklist tells you exactly what's missing.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="requirements" class="section">
+      <div class="wrap">
+        <h2>Requirements</h2>
+        <div class="two-col">
+          <ul class="checks">
+            <li><strong>Windows 10 or 11</strong>, 64-bit</li>
+            <li><strong>Apple Devices</strong> app or iTunes (free)</li>
+            <li>A <strong>USB data cable</strong> for your iPhone</li>
+            <li><strong>Developer Mode</strong> on iOS 16 and newer (LocShift guides you)</li>
+            <li>An internet connection the first time you use each iOS version</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>iOS version</th><th>Admin rights</th><th>Location lasts until</th></tr></thead>
+              <tbody>
+                <tr><td>17.4 and newer</td><td>Not needed</td><td>Reset, unplug, or quit LocShift</td></tr>
+                <tr><td>17.0 – 17.3</td><td>Needed</td><td>Reset, unplug, or quit LocShift</td></tr>
+                <tr><td>16 and older</td><td>Not needed</td><td>Reset or a phone restart</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details>
+          <summary>Does it need a jailbreak or an app on my iPhone?</summary>
+          <p>No. LocShift uses the same developer location service Apple's own tools use. Nothing is installed on the phone.</p>
+        </details>
+        <details>
+          <summary>Windows says "Windows protected your PC". Is that safe?</summary>
+          <p>That's SmartScreen being cautious about a new app. Click <strong>More info</strong> and then <strong>Run anyway</strong>.</p>
+        </details>
+        <details>
+          <summary>The location jumped back to where I really am.</summary>
+          <p>On iOS 17 and newer the simulated location only lasts while LocShift is open and the phone is connected. Plug it back in and Teleport again.</p>
+        </details>
+        <details>
+          <summary>LocShift says "Apple device support not found".</summary>
+          <p>Install the Apple Devices app or iTunes. If one is already installed, open Windows <em>Services</em> and make sure <strong>Apple Mobile Device Service</strong> is running, then restart LocShift.</p>
+        </details>
+        <details>
+          <summary>How do I turn on Developer Mode?</summary>
+          <p>On the iPhone go to <em>Settings › Privacy &amp; Security › Developer Mode</em> and switch it on. The phone restarts; unlock it and tap <strong>Turn On</strong>. If the switch isn't there, press <strong>Try again</strong> in LocShift once and look again.</p>
+        </details>
+        <details>
+          <summary>Why is there a small banner at the top of the app?</summary>
+          <p>LocShift is free. A single text banner helps cover the costs. It never pops up, makes no sound, and collects no personal data.</p>
+        </details>
+        <details>
+          <summary>Is there a Mac version?</summary>
+          <p>Not yet. macOS is planned.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <div class="wrap narrow center">
+        <img src="img/icon.png" alt="" width="72" height="72" />
+        <h2>Get LocShift</h2>
+        <p class="section-lead">Free for Windows 10 and 11 (64-bit).</p>
+        <a class="btn btn-big download-link" href="https://github.com/dotwingz/locshift-site/releases/latest">Download for Windows</a>
+        <p class="small"><span class="version-label"></span> <a href="https://github.com/dotwingz/locshift-site/releases">All releases</a> · <a class="msi-link" href="https://github.com/dotwingz/locshift-site/releases/latest">MSI</a> · <a class="zip-link" href="https://github.com/dotwingz/locshift-site/releases/latest">Portable zip</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>LocShift</strong> is meant for app development, testing and personal privacy. You are responsible for how you use it: many apps and games forbid location spoofing in their terms of service. Don't use it to mislead people, commit fraud, or break any law.</p>
+      <p>LocShift is not affiliated with or endorsed by Apple Inc. iPhone and iOS are trademarks of Apple Inc. Map data © OpenStreetMap contributors. Screenshot maps are illustrative.</p>
+      <p>© 2026 LocShift</p>
+    </div>
+  </footer>
+
+  <script src="download.js" defer></script>
+</body>
+</html>
