@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "enabled": false,
+  "rotateSeconds": 30,
+  "refreshMinutes": 60,
+  "ads": [
+    {
+      "id": "sponsor-1",
+      "type": "text",
+      "text": "Sponsored: your message here, up to 140 characters",
+      "link": "https://example.com/?utm_source=locshift"
+    }
+  ]
+}

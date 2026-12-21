@@ -115,3 +115,11 @@ details p { color: var(--muted); margin: 0 0 18px; }
   .grid { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
 }
+
+.smartscreen { margin: 4px 0 0; font-size: 0.85rem; color: var(--muted); background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; max-width: 460px; }
+.center .smartscreen { margin: 16px auto 0; }
+.prose h1 { font-size: 2.2rem; }
+.prose h2 { font-size: 1.4rem; margin-top: 1.6em; }
+.prose p, .prose li { color: var(--muted); }
+.prose table { margin: 16px 0; border: 1px solid var(--border); }
+.prose td, .prose th { vertical-align: top; font-size: 0.9rem; }

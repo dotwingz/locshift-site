@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy · LocShift</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./"><img src="img/icon.png" alt="" width="28" height="28" /> LocShift</a>
+      <nav><a class="btn btn-small" href="./#download">Download</a></nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="wrap narrow prose">
+<h1>LocShift privacy policy</h1>
+<p><em>Last updated: 21 December 2026</em></p>
+<p>LocShift is a Windows app that sets a simulated location on an iPhone you connect by USB. It has no accounts and does not collect personal data. This page lists every network request the app makes.</p>
+<h2>What stays on your computer</h2>
+<ul>
+<li>Your settings, favourites and recent locations are saved only on your PC, in <code>%APPDATA%\app.locshift.desktop</code>.</li>
+<li>Information about your iPhone (name, iOS version, device ID) is read over USB and is never sent to LocShift or anyone else.</li>
+<li>The locations you teleport to are sent only to your own iPhone.</li>
+</ul>
+<h2>Network requests the app makes</h2>
+<table>
+<thead>
+<tr>
+<th>Request</th>
+<th>Sent to</th>
+<th>What it contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Map tiles</td>
+<td>The map provider shown in the map's corner (e.g. MapTiler or OpenStreetMap)</td>
+<td>The map area you are viewing, your IP address, and the app name and version</td>
+</tr>
+<tr>
+<td>Address search, only when you press Enter</td>
+<td>The search service in Settings (OpenStreetMap Nominatim by default)</td>
+<td>The text you searched for, your IP address, and the app name and version</td>
+</tr>
+<tr>
+<td>Developer disk image, once per iOS version</td>
+<td>GitHub (image download) and Apple (<code>gs.apple.com</code>, iOS 17+ signing)</td>
+<td>Your iPhone's model and chip ID, which Apple requires to sign the image. This is the same request Apple's Xcode makes.</td>
+</tr>
+<tr>
+<td>Banner ad</td>
+<td>The LocShift ad server</td>
+<td>A request for the current ad list and images. No identifiers.</td>
+</tr>
+<tr>
+<td>Update check, if enabled</td>
+<td>GitHub Releases</td>
+<td>A request for the latest version number</td>
+</tr>
+</tbody>
+</table>
+<p>LocShift does not use analytics, cookies, advertising IDs or tracking. Ads are chosen the same for everyone and are not personalised. Clicking an ad opens its link in your own browser, and from then on that website's own privacy policy applies.</p>
+<p>Third-party services (map, search, Apple, GitHub) handle requests under their own privacy policies.</p>
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/dotwingz/locshift-site/issues">https://github.com/dotwingz/locshift-site/issues</a></p>
+    </div>
+  </main>
+  <footer class="footer"><div class="wrap"><p><a href="./">Home</a> · © 2026 LocShift</p></div></footer>
+</body>
+</html>
